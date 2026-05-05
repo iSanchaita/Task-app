@@ -1,0 +1,91 @@
+{
+  "tasks": [
+    {
+      "id": "dsjbfks",
+      "title": "first task title",
+      "desc": "first task description",
+      "user_id": "idfhgd"
+    },
+    {
+      "title": "Second task title edited",
+      "desc": "second task description",
+      "user_id": "idfhgd",
+      "id": "absdkahd"
+    },
+    {
+      "title": "adding new title edited",
+      "desc": "adding new desc",
+      "user_id": null,
+      "id": "RcMBzmHMcR4"
+    },
+    {
+      "title": "new title edited",
+      "desc": "new desc edited",
+      "user_id": "YccdJzh3J-8",
+      "id": "ZuygQpJBj0I"
+    },
+    {
+      "title": "Hello, myself Pankaj",
+      "desc": "Hello every one",
+      "user_id": "lakjfljsf",
+      "id": "YhgITxxhomk"
+    },
+    {
+      "title": "New title again",
+      "desc": "new desc again",
+      "user_id": "lakjfljsf",
+      "id": "mGFp7L-C7sc"
+    },
+    {
+      "title": "Project",
+      "desc": "It is a react project which I am making.",
+      "user_id": "G5c5I9Xhies",
+      "id": "XneN1Xth2Kc"
+    },
+    {
+      "title": "Tuesday",
+      "desc": "Today react class maybe last day ",
+      "user_id": "G5c5I9Xhies",
+      "id": "mLX0SLVrI8s"
+    },
+    {
+      "title": "Market",
+      "desc": "go to market tomorrow",
+      "user_id": "G5c5I9Xhies",
+      "id": "DstI1X5BMfI"
+    }
+  ],
+  "users": [
+    {
+      "id": "idfhgd",
+      "name": "Nisha Masanta",
+      "email": "nisha@gmail.com",
+      "pass1": "Nisha@123"
+    },
+    {
+      "id": "lakjfljsf",
+      "name": "Pankaj Pal",
+      "email": "pankaj.pal@yahoo.com",
+      "pass1": "Pankaj@123"
+    },
+    {
+      "name": "Subhankar Mahapatra",
+      "email": "subhankar@gmail.com",
+      "pass1": "Subha@123",
+      "id": "YccdJzh3J-8"
+    },
+    {
+      "name": "Akansha Roy",
+      "email": "akansha123@gmail.com",
+      "pass1": "Akansha@123",
+      "id": "G5c5I9Xhies"
+    },
+    {
+      "name": "Akansha Roy",
+      "email": "akansha123@gmail.com",
+      "pass1": "Akansha@123",
+      "id": "rqNTQ1jwRcI"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
